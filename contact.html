@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<head>
+<title>Contact</title>
+
+<style>
+    body{
+        margin:0;
+        font-family: Arial, sans-serif;
+        background:#ffffff;
+    }
+
+    .sidebar{
+        width:220px;
+        background:white;
+        height:100vh;
+        position:fixed;
+        left:0;
+        top:0;
+        padding:20px;
+        border-right:1px solid #ddd;
+        text-align:center;
+        overflow-y:auto;
+    }
+
+    .sidebar h2{
+        margin-top:0;
+        font-size:22px;
+        font-weight:bold;
+    }
+
+    .sidebar p{
+        font-size:13px;
+        margin-bottom:30px;
+    }
+
+    .sidebar a{
+        display:block;
+        padding:8px 0;
+        text-decoration:none;
+        color:black;
+        margin-bottom:4px;
+        font-size:15px;
+    }
+
+    .sidebar a:hover{
+        color:#007bff;
+    }
+
+    .copyright{
+        margin-top:40px;
+        font-size:12px;
+        text-align:center;
+    }
+
+    /* MAIN CONTENT */
+    .content{
+        margin-left:250px;
+        padding:40px;
+    }
+
+    h1{
+        font-size:26px;
+        letter-spacing:3px;
+        margin-bottom:20px;
+    }
+
+    .subtitle{
+        letter-spacing:4px;
+        font-size:12px;
+        color:#7a7a7a;
+    }
+
+    .contact-container{
+        display:flex;
+        gap:50px;
+        margin-top:20px;
+    }
+
+    .left-box{
+        width:40%;
+    }
+
+    .info-item{
+        display:flex;
+        align-items:center;
+        gap:20px;
+        background:#f2f4f7;
+        padding:20px;
+        border-radius:6px;
+        margin-bottom:25px;
+    }
+
+    .emoji{
+        font-size:35px;
+        width:50px;
+        text-align:center;
+    }
+
+    .right-box{
+        width:50%;
+    }
+
+    .form-input{
+        width:100%;
+        padding:15px;
+        border:1px solid #e2e2e2;
+        background:#f5f6fa;
+        border-radius:4px;
+        margin-bottom:18px;
+        font-size:15px;
+    }
+
+    .form-input:focus{
+        outline:none;
+        border-color:#5abaff;
+        background:white;
+    }
+
+    textarea{
+        height:150px;
+        resize:none;
+    }
+
+    .send-btn{
+        padding:12px 25px;
+        background:#0094ff;
+        color:white;
+        border:none;
+        font-size:14px;
+        border-radius:4px;
+        cursor:pointer;
+    }
+
+    .send-btn:hover{
+        background:#007ad1;
+    }
+
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>Muizz Afiq</h2>
+    <p>My E-Resume</p>
+
+    <a href="index.html">HOMEPAGE</a>
+    <a href="profilee.html">PROFILE</a>
+    <a href="education.html">ACADEMIC BACKGROUND</a>
+    <a href="hobbies.html">FAMILY & HOBBIES</a>
+    <a href="experience.html">EXPERIENCE</a>
+    <a href="skills.html">SKILLS</a>
+    <a href="contact.html" style="color:blue;">GET IN TOUCH</a>
+
+    <div class="copyright">
+         ©2025 Muizz <br>All rights reserved <br>
+    </div>
+</div>
+
+
+<div class="content">
+
+    <p class="subtitle">GET IN TOUCH</p>
+    <h1>CONTACT</h1>
+
+    <div class="contact-container">
+
+        <div class="left-box">
+
+            <div class="info-item">
+                <div class="emoji">📧</div>
+                <div>
+                    <b>Email</b><br>
+                    muizzafiq00@gmail.com
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="emoji">📞</div>
+                <div>
+                    <b>Phone</b><br>
+                    +60 13-7407336
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="emoji">📸</div>
+                <div>
+                    <b>Instagram</b><br>
+                    @muizzzafiq
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="emoji">🎵</div>
+                <div>
+                    <b>TikTok</b><br>
+                    @muizzzzafiq
+                </div>
+            </div>
+
+        </div>
+
+        <div class="right-box">
+ <form action="mailto:muizzafiq00@gmail.com" method="post" enctype="text/plain">
+            <input type="text" class="form-input" placeholder="Name">
+            <input type="email" class="form-input" placeholder="Email">
+            <input type="text" class="form-input" placeholder="Subject">
+            <textarea class="form-input" placeholder="Message"></textarea>
+            <button class="send-btn">SEND MESSAGE</button>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

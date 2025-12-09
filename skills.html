@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<head>
+<title>My Skills</title>
+
+<style>
+    body{
+        margin:0;
+        font-family: Arial, sans-serif;
+        background:#ffffff;
+    }
+
+    .sidebar{
+        width:220px;
+        background:white;
+        height:100vh;
+        left:0;
+        top:0;
+        position:fixed;
+        padding:20px;
+        border-right:1px solid #ddd;
+        text-align:center;
+    }
+
+    .sidebar h2{
+        margin:0;
+        font-size:22px;
+        font-weight:bold;
+    }
+
+    .sidebar p{
+        font-size:13px;
+        margin-bottom:30px;
+    }
+
+    .sidebar a{
+        display:block;
+        padding:8px 0;
+        text-decoration:none;
+        color:black;
+        margin-bottom:4px;
+        font-size:15px;
+    }
+
+    .sidebar a:hover{
+        color:#007bff;
+    }
+
+    .copyright{
+        margin-top:40px;
+        font-size:12px;
+        text-align:center;
+    }
+
+    .content{
+        margin-left:250px;
+        padding:40px;
+    }
+
+    h1{
+        font-size:26px;
+        letter-spacing:3px;
+        margin-bottom:20px;
+    }
+
+    .subtitle{
+        letter-spacing:4px;
+        font-size:12px;
+        color:#7a7a7a;
+    }
+
+    .skill-box{
+        margin-bottom:30px;
+    }
+
+    .skill-header{
+        display:flex;
+        justify-content:space-between;
+        font-size:15px;
+        margin-bottom:5px;
+    }
+
+    .bar{
+        width:100%;
+        height:6px;
+        background:#eee;
+        border-radius:4px;
+        position:relative;
+    }
+
+    .bar-fill{
+        height:6px;
+        border-radius:4px;
+        position:absolute;
+        top:0;
+        left:0;
+    }
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+    <h3>Muizz Afiq</h3>
+    <p>My E-Resume</p>
+
+    <a href="index.html">HOMEPAGE</a>
+    <a href="profilee.html">PROFILE</a>
+    <a href="education.html">ACADEMIC BACKGROUND</a>
+    <a href="hobbies.html">FAMILY & HOBBIES</a>
+    <a href="experience.html">EXPERIENCE</a>
+    <a href="skills.html" style="color:blue;">SKILLS</a>
+    <a href="contact.html">GET IN TOUCH</a>
+
+    <div class="copyright">
+          ©2025 Muizz <br> All rights reserved
+    </div>
+</div>
+
+
+<div class="content">
+
+    <p class="subtitle">MY SPECIALTY</p>
+    <h1>MY SKILLS</h1>
+
+    <p style="max-width:700px;">
+        This page shows my creative and technical skills. These tools help me design, edit 
+        and complete work effectively for different types of digital projects and tasks.
+    </p>
+
+    <div class="skill-box">
+        <div class="skill-header">
+            <span>CapCut</span>
+            <span>70%</span>
+        </div>
+        <div class="bar">
+            <div class="bar-fill" style="width:70%; background:#2BA8FF;"></div>
+        </div>
+    </div>
+
+    <div class="skill-box">
+        <div class="skill-header">
+            <span>Picsart</span>
+            <span>60%</span>
+        </div>
+        <div class="bar">
+            <div class="bar-fill" style="width:60%; background:#FFD74D;"></div>
+        </div>
+    </div>
+
+    <div class="skill-box">
+        <div class="skill-header">
+            <span>Canva</span>
+            <span>80%</span>
+        </div>
+        <div class="bar">
+            <div class="bar-fill" style="width:80%; background:#FFB6D5;"></div> <!-- Soft Pink -->
+        </div>
+    </div>
+
+    <div class="skill-box">
+        <div class="skill-header">
+            <span>Microsoft Office</span>
+            <span>70%</span>
+        </div>
+        <div class="bar">
+            <div class="bar-fill" style="width:70%; background:#4ACC7A;"></div> <!-- Green -->
+        </div>
+    </div>
+
+<div class="media-section">
+    <h2>VIDEO</h2>
+    <video width="500" controls>
+        <source src="video.mp4" type="video/mp4">       
+    </video>
+
+    <h2 style="margin-top:25px;">Music</h2>
+    <audio controls>
+        <source src="pelita api.mp3" type="audio/mpeg">
+    </audio>
+</div>
+</div>
+
+</body>
+</html>
